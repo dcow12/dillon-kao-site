@@ -65,6 +65,14 @@ export const site = {
       ],
     },
     {
+      role: "Hardware Integration Subteam Member",
+      org: "Solar Car Team",
+      logo: "/logos/solar-car.png",
+      mark: "",
+      dates: "Sept 2026 – Present",
+      points: ["PCB design, schematic capture, and circuit layout in KiCad."],
+    },
+    {
       role: "Appropriations Member and Data Tooler",
       org: "UVA Student Council",
       logo: "/logos/student-council.png",
