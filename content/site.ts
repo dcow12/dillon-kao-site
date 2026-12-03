@@ -33,8 +33,9 @@ export const site = {
     {
       role: "Data Analytics & Automation Intern",
       org: "ESG Real Estate Lab / ModeScore",
-      logo: "",
-      mark: "ESG",
+      logo: "/logos/esg-re-lab.png",
+      mark: "",
+      fill: false,
       dates: "Nov 2026 – Present",
       points: [
         "Automated analysis of 5 mobility metrics for a UVA sustainability assessment pilot by building a Python data pipeline.",
@@ -47,6 +48,7 @@ export const site = {
       org: "Roblox",
       logo: "/logos/roblox.png",
       mark: "",
+      fill: true,
       dates: "June 2024 – Present",
       points: [
         "Build Roblox games in Lua, implementing player controls, gameplay systems, and interactive mechanics.",
@@ -58,6 +60,7 @@ export const site = {
       org: "Taiwanese Student Association",
       logo: "/logos/tsa.png",
       mark: "",
+      fill: false,
       dates: "Sept 2026 – Present",
       points: [
         "Develop and deploy React/TypeScript website features for a student organization drawing 200+ attendees, shipped through Vercel.",
@@ -69,6 +72,7 @@ export const site = {
       org: "Solar Car Team",
       logo: "/logos/solar-car.png",
       mark: "",
+      fill: false,
       dates: "Sept 2026 – Present",
       points: ["PCB design, schematic capture, and circuit layout in KiCad."],
     },
@@ -77,16 +81,27 @@ export const site = {
       org: "UVA Student Council",
       logo: "/logos/student-council.png",
       mark: "",
+      fill: true,
       dates: "Sept 2025 – Present",
       points: [
         "Automated funding data validation with a Python CSV-cleaning pipeline and Streamlit dashboard that flags missing records.",
       ],
     },
     {
+      role: "Volunteer Classroom Consultant",
+      org: "UVA VISAS",
+      logo: "/logos/visas.png",
+      mark: "",
+      fill: true,
+      dates: "",
+      points: [],
+    },
+    {
       role: "Friendship Buddy and Board Member",
       org: "Friendship Circle of Virginia",
       logo: "/logos/friendship-circle.png",
       mark: "",
+      fill: false,
       dates: "Dec 2021 – Present",
       points: [
         "Helped raise $5,000+ in donations by mentoring children with special needs through the Teen Buddy program and contributing to a fundraising feature.",

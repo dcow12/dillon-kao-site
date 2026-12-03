@@ -1460,3 +1460,13 @@ button {
     border-radius: 8px;
   }
 }
+
+/* Square app-style icons fill their whole tile */
+.exp-logo-fill {
+  background: transparent;
+}
+
+.exp-logo-fill img {
+  padding: 0;
+  object-fit: cover;
+}
