@@ -8,9 +8,13 @@ export function ExperienceList({ items }: { items: readonly Item[] }) {
     <ul className="exp-list">
       {items.map((item, i) => (
         <li key={item.role + item.org} className="exp-item" data-reveal style={{ "--i": i } as CSSProperties}>
-          <div className="exp-logo" aria-hidden="true">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={item.logo} alt="" loading="lazy" decoding="async" />
+          <div className={`exp-logo ${item.logo ? "" : "exp-logo-text"}`} aria-hidden="true">
+            {item.logo ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={item.logo} alt="" loading="lazy" decoding="async" />
+            ) : (
+              item.mark
+            )}
           </div>
           <div className="exp-body">
             <div className="exp-head">
