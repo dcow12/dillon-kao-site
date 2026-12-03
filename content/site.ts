@@ -94,7 +94,9 @@ export const site = {
       mark: "",
       fill: true,
       dates: "Sept 2026 – Present",
-      points: [],
+      points: [
+        "Coach English-as-a-second-language students on their class presentations, helping them structure ideas, practice delivery, and speak with confidence.",
+      ],
     },
     {
       role: "Friendship Buddy and Board Member",
