@@ -93,7 +93,7 @@ export const site = {
       logo: "/logos/visas.png",
       mark: "",
       fill: true,
-      dates: "",
+      dates: "Sept 2026 – Present",
       points: [],
     },
     {
